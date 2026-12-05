@@ -1,0 +1,6 @@
+numpy>=1.26
+pillow>=10
+scipy>=1.11
+matplotlib>=3.8
+scikit-image>=0.22  # sample cover images for experiments only
+pytest>=8

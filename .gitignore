@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+# evidence and large images never go in git
+*.raw
+*.vmem
+*.mem
+*.E01
+*.dd
+evidence/
