@@ -1,0 +1,2 @@
+volatility3>=2.5   # only needed for `run`/`triage`; analysis is pure standard library
+pytest>=8

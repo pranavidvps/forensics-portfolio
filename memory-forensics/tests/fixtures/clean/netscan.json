@@ -1,0 +1,107 @@
+
+[
+  {
+    "Created": "2019-12-11T14:30:07+00:00",
+    "ForeignAddr": "0.0.0.0",
+    "ForeignPort": 0,
+    "LocalAddr": "0.0.0.0",
+    "LocalPort": 135,
+    "Offset": 1040197447,
+    "Owner": "svchost.exe",
+    "PID": 620,
+    "Proto": "TCPv4",
+    "State": "LISTENING",
+    "__children": []
+  },
+  {
+    "Created": "2019-12-11T14:30:06+00:00",
+    "ForeignAddr": "0.0.0.0",
+    "ForeignPort": 0,
+    "LocalAddr": "0.0.0.0",
+    "LocalPort": 49155,
+    "Offset": 1040244803,
+    "Owner": "lsass.exe",
+    "PID": 516,
+    "Proto": "TCPv4",
+    "State": "LISTENING",
+    "__children": []
+  },
+  {
+    "Created": "2019-12-11T14:30:03+00:00",
+    "ForeignAddr": "0.0.0.0",
+    "ForeignPort": 0,
+    "LocalAddr": "10.0.2.15",
+    "LocalPort": 139,
+    "Offset": 1040187595,
+    "Owner": "System",
+    "PID": 4,
+    "Proto": "TCPv4",
+    "State": "LISTENING",
+    "__children": []
+  },
+  {
+    "Created": "2019-12-11T14:30:09+00:00",
+    "ForeignAddr": "*",
+    "ForeignPort": 0,
+    "LocalAddr": "0.0.0.0",
+    "LocalPort": 5355,
+    "Offset": 1040205867,
+    "Owner": "svchost.exe",
+    "PID": 820,
+    "Proto": "UDPv4",
+    "State": null,
+    "__children": []
+  },
+  {
+    "Created": "2019-12-11T14:35:20+00:00",
+    "ForeignAddr": "93.184.216.34",
+    "ForeignPort": 443,
+    "LocalAddr": "10.0.2.15",
+    "LocalPort": 49170,
+    "Offset": 1040273362,
+    "Owner": "iexplore.exe",
+    "PID": 2300,
+    "Proto": "TCPv4",
+    "State": "ESTABLISHED",
+    "__children": []
+  },
+  {
+    "Created": "2019-12-11T14:35:21+00:00",
+    "ForeignAddr": "93.184.216.34",
+    "ForeignPort": 80,
+    "LocalAddr": "10.0.2.15",
+    "LocalPort": 49171,
+    "Offset": 1040273363,
+    "Owner": "iexplore.exe",
+    "PID": 2300,
+    "Proto": "TCPv4",
+    "State": "CLOSED",
+    "__children": []
+  },
+  {
+    "Created": "2019-12-11T14:30:08+00:00",
+    "ForeignAddr": "::",
+    "ForeignPort": 0,
+    "LocalAddr": "::",
+    "LocalPort": 135,
+    "Offset": 1040198727,
+    "Owner": "svchost.exe",
+    "PID": 700,
+    "Proto": "TCPv6",
+    "State": "LISTENING",
+    "__children": []
+  },
+  {
+    "Created": "2019-12-11T14:36:40+00:00",
+    "ForeignAddr": "10.0.2.2",
+    "ForeignPort": 445,
+    "LocalAddr": "10.0.2.15",
+    "LocalPort": 49180,
+    "Offset": 1040249692,
+    "Owner": "svchost.exe",
+    "PID": 820,
+    "Proto": "TCPv4",
+    "State": "ESTABLISHED",
+    "__children": []
+  }
+]

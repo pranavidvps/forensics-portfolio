@@ -1,0 +1,18 @@
+
+[
+  {
+    "CommitCharge": 16,
+    "Disasm": "...",
+    "End VPN": 3866623,
+    "File output": "Disabled",
+    "Hexdump": "48 89 5c 24 08 57 48 83 ec 20 cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc",
+    "Notes": null,
+    "PID": 2300,
+    "PrivateMemory": 1,
+    "Process": "iexplore.exe",
+    "Protection": "PAGE_EXECUTE_READWRITE",
+    "Start VPN": 3801088,
+    "Tag": "VadS",
+    "__children": []
+  }
+]
